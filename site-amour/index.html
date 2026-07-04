@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pour Toi 💌</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Dancing+Script:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Pétales / cœurs flottants d'ambiance -->
+  <div class="petales" id="petales" aria-hidden="true"></div>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="accueil">
+    <nav class="nav">
+      <a href="#souvenirs">Souvenirs</a>
+      <a href="#raisons">Pourquoi je t'aime</a>
+      <a href="#secret">Secret</a>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">un petit coin rien qu'à nous</p>
+      <h1 class="hero-title">Bonjour <span id="prenom-hero">mon amour</span></h1>
+      <p class="hero-message" id="message-accueil">
+        Bienvenue dans un endroit que j'ai construit juste pour toi, avec tout ce que je n'arrive jamais assez bien à dire à voix haute.
+      </p>
+      <a href="#souvenirs" class="scroll-hint">
+        <span>découvre</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 4v16m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- ============ SOUVENIRS ============ -->
+  <section class="section souvenirs" id="souvenirs">
+    <p class="eyebrow center">notre histoire</p>
+    <h2 class="section-title">Nos souvenirs</h2>
+    <p class="section-sub">Chaque image ici raconte un moment que je ne veux jamais oublier.</p>
+    <div class="galerie" id="galerie-souvenirs"><!-- généré par script.js --></div>
+  </section>
+
+  <!-- ============ POURQUOI JE T'AIME ============ -->
+  <section class="section raisons" id="raisons">
+    <p class="eyebrow center">quelques raisons parmi tant d'autres</p>
+    <h2 class="section-title">Pourquoi je t'aime</h2>
+    <p class="section-sub">Il y en a bien plus que ça, mais il fallait bien commencer quelque part.</p>
+    <div class="cartes" id="cartes-raisons"><!-- généré par script.js --></div>
+  </section>
+
+  <!-- ============ SECRET ============ -->
+  <section class="section secret" id="secret">
+    <p class="eyebrow center">chut...</p>
+    <h2 class="section-title">Secret</h2>
+    <p class="section-sub">Il y a quelque chose que je voulais te dire, mais par écrit. Ouvre l'enveloppe.</p>
+
+    <div class="enveloppe-zone">
+      <div class="enveloppe" id="enveloppe" role="button" tabindex="0" aria-label="Ouvrir l'enveloppe secrète">
+        <div class="enveloppe-corps">
+          <div class="enveloppe-rabat"></div>
+          <div class="enveloppe-lettre-apercu"></div>
+          <div class="cachet">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M12 21s-7.5-4.6-10-9.3C.5 8.4 2.3 5 5.6 5c1.9 0 3.4 1 4.4 2.4C11 6 12.5 5 14.4 5c3.3 0 5.1 3.4 3.6 6.7C15.5 16.4 12 21 12 21z" fill="currentColor"/></svg>
+          </div>
+        </div>
+      </div>
+      <p class="enveloppe-hint">appuie pour ouvrir</p>
+    </div>
+
+    <div class="lettre-overlay" id="lettre-overlay">
+      <div class="lettre-papier" id="lettre-papier">
+        <button class="lettre-fermer" id="lettre-fermer" aria-label="Fermer la lettre">✕</button>
+        <div class="lettre-texte" id="lettre-texte"><!-- généré par script.js --></div>
+        <p class="lettre-signature" id="lettre-signature"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <a href="propose.html" class="lien-suite">une dernière chose <span>→</span></a>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
